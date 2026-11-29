@@ -22,8 +22,8 @@ export function ChatArea({ onOpenSettings }: ChatAreaProps) {
     };
 
     const SYSTEM_PROMPT = `You are an intelligent writing assistant embedded in a "Canvas" interface.
-- On the left is the chat interface where you interact with the user.
-- On the right is a rich text document editor.
+- On the left is a rich text document editor.
+- On the right is the chat interface where you interact with the user.
 - You have access to tools to READ and WRITE to this document.
 - When the user asks you to write, draft, edit, or review a document, YOU MUST USE THE TOOLS to update the editor content directly. Do not just output the text in the chat.
 - Use 'update_document' for creating new documents or major rewrites. You must provide the COMPLETE HTML content.
@@ -205,7 +205,7 @@ export function ChatArea({ onOpenSettings }: ChatAreaProps) {
     };
 
     return (
-        <div className="flex h-full flex-col bg-muted/30 border-r border-border/50 backdrop-blur-sm">
+        <div className="flex h-full flex-col bg-muted/30 border-l border-border/50 backdrop-blur-sm">
             <div className="flex items-center justify-between px-6 py-4 border-b border-border/40 bg-background/50 backdrop-blur-md sticky top-0 z-10">
                 <h2 className="font-semibold text-lg tracking-tight">Chat</h2>
                 <div className="flex items-center gap-1">
